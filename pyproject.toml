@@ -53,4 +53,4 @@ docstring-code-format = true
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP", "SIM", "C4", "RET", "RUF", "TID"]
-allowed-confusables = ["ɪ", "“", "”"]                                 # Tokenizer uses it!
+allowed-confusables = ["ɪ", "“", "”"]    # Tokenizer uses it!
