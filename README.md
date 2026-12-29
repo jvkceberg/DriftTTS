@@ -23,6 +23,7 @@ Official implementation of **DriftTTS**, a one-stage approach that uses generati
 | Matcha-TTS   |  10   |   1.93    |   4.38 ± 0.08   |     18.7      |
 | RapFlow-TTS  |   2   |   1.82    |   4.42 ± 0.08   |     5.85      |
 | Matcha-TTS   |   1   |   1.86    |   4.09 ± 0.10   |     4.15      |
+|   + MeanFlow |   1   |   1.83    |   4.39 ± 0.07   |     4.19      |
 | RapFlow-TTS  |   1   |   1.79    |   4.38 ± 0.08   |     4.19      |
 | **DriftTTS** |   1   |   1.80    | **4.43 ± 0.08** |     4.41      |
 
@@ -84,6 +85,8 @@ uv run drifttts -h
    ```
 
 ## Train
+
+> There exists a method not mentioned in the paper, which official checkpoint uses. Hope you [read](https://github.com/jvkceberg/DriftTTS/issues/1) before training.
 
 1. Download MAE extractor checkpoint
 
