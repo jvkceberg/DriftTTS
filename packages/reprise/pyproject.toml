@@ -1,0 +1,25 @@
+[project]
+name = "reprise"
+version = "0.1.0"
+description = "Pipeline abstraction library for DriftTTS"
+readme = "README.md"
+authors = [
+    { name = "jvkceberg", email = "dawnblack05@uos.ac.kr" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "lightning>=2.6.6",
+    "pydantic>=2.14.4,<2.15",  # because of generate_arguments_schema
+    "pyyaml>=6.0.5",
+    "torch>=2.16.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17.8",
+    "ty>=1.5.0",
+]
